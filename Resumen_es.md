@@ -1,9 +1,5 @@
-# Entitas-Java
-
-
-![EntitasJavaLogo ](https://raw.githubusercontent.com/Rubentxu/Entitas-Java/master/codegenerator/src/main/resources/img/EntitasJavaLOGO.png "Entitas-Java")
-
 ### Resumen
+
 Entitas-Java es un port  de [Entitas-CSharp](https://github.com/sschmid/Entitas-CSharp).
 Entitas es un denominado Entity Component System Framework ([ECS](http://t-machine.org/index.php/2007/09/03/entity-systems-are-the-future-of-mmog-development-part-1/)).
 
