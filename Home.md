@@ -42,9 +42,13 @@ La anotacion @Component tiene los parametros a configurar:
 Algunas de las clases que puedes generar son:
 
 > `[NombrePool]ComponentIds` : Tienes los indices de todos los componentes, sus nombres y clases.
+
 > `[NombrePool]Matcher` : Tiene todos la relacion de los matcher para cada componente.
+
 > `Entiy`  :  Hereda de Entity base y tiene metodos de ayuda para gestionar los componentes de la entidad.
+
 > `[NombrePool]Pool`  :  Hereda de BasePool y tiene metodos de ayuda para gestionar los componentes anotados con isSingleEntity=true .
+
 > `Pools`  :  Metodos de ayuda para crear los diferentes pools y donde se guarda la instancia de todos los pools.
 
 
